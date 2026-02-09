@@ -1,0 +1,77 @@
+/*
+Template Name: Bikes Point
+File: Layout CSS
+Author: TemplatesOnWeb
+Author URI: https://www.templateonweb.com/
+Licence: <a href="https://www.templateonweb.com/license">Website Template Licence</a>
+*/
+
+/*********************blog****************/
+.blog_1_right1_inner_left{
+  margin:1px;
+ }
+.tags a {
+    display: block;
+    padding: 10px 20px;
+    margin: 0px 5px 8px 0px;
+    transition: 0.3s;
+	color: var(--bs-dark);
+    font-size: 14px;
+	border:1px solid var(--border_light);
+}
+.tags a:hover {
+    background: var(--red);
+	color: var(--bs-white);
+	border:1px solid var(--red);
+}
+.blog_1_dt1{
+   border-top:3px solid var(--red);
+ }
+/*********************blog_end****************/
+
+
+
+@media screen and (max-width : 767px){
+.blog_1_right{
+  margin-top:20px;
+ }
+.blog_dt1_inner_right {
+  text-align:left!important;
+  margin-top:15px;
+ } 
+.social_icon1 a {
+ margin-top:3px;
+ } 
+ }
+
+
+@media (min-width:576px) and (max-width:767px) {
+.blog_dt1_inner_right {
+  text-align:right!important;
+  margin-top:0;
+ } 
+.social_icon1 a {
+  width:35px;
+  height:35px;
+  line-height:35px;
+ }
+ }
+ 
+@media (min-width:768px) and (max-width:991px) {
+
+ }
+
+@media (min-width:992px) and (max-width:1200px) {
+
+
+ }
+
+@media (min-width:1201px) and (max-width:1310px) {
+
+ }
+@media screen and (min-width : 1400px){
+
+
+ }
+
+
